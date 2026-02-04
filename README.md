@@ -2,19 +2,20 @@
 <img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
 </div>
 
-# Run and deploy your AI Studio app
+# Execute e implemente seu aplicativo AI Studio
 
-This contains everything you need to run your app locally.
+Este arquivo contém tudo o que você precisa para executar seu aplicativo localmente.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1zWBwkksDoLSFDqY04Eehn4_gfj9TJ0e9
+Visualize seu aplicativo no AI Studio: https://ai.studio/apps/drive/1zWBwkksDoLSFDqY04Eehn4_gfj9TJ0e9
 
-## Run Locally
+## Executar localmente
 
-**Prerequisites:**  Node.js
+**Pré-requisitos:**  Node.js
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. Instale as dependências:
+
+`npm install`
+2. Defina a variável `GEMINI_API_KEY` no arquivo [.env.local](.env.local) com a sua chave de API do Gemini
+3. Execute o aplicativo:
+`npm run dev`
