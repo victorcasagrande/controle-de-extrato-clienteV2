@@ -1,0 +1,5 @@
+{
+  "name": "Controle de Extrato Cliente",
+  "description": "Uma aplicação web interna para escritórios de contabilidade para automatizar a coleta, rastreamento e alocação de extratos bancários de clientes.",
+  "requestFramePermissions": []
+}
